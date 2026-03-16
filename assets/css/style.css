@@ -1,0 +1,52 @@
+/* *{
+    padding: 0;
+    margin: 0 auto;
+    font-family: cursive;
+} */
+
+body{
+    background-image: url("../img/download.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+.container{
+    display: flex;
+    padding: 12px;
+}
+
+h1{
+    background-color: black;
+    color: white;
+}
+h1:hover{
+    background-color: white;
+}
+.Luxo:hover{color: black;}
+.Luxo1{
+    background-color: red;
+    color: white;
+}
+
+.Luxo, .Luxo1{padding: 12px;margin: 12px;}
+
+
+/* HTML: <div class="ribbon">Your text content</div> */
+.ribbon {
+  font-size: 28px;
+  font-weight: bold;
+  color: #fff;
+}
+.ribbon {
+  --f: .5em; /* control the folded part*/
+  --r: .8em; /* control the ribbon shape */
+  
+  position: absolute;
+  left: 20px;
+  top: calc(-1*var(--f));
+  padding: .2em;
+  background: #BF4D28;
+  border-left: var(--f) solid #0005;
+  border-bottom: var(--r) solid #0000;
+  clip-path: polygon(var(--f) 0,100% 0,100% calc(100% - var(--r)),calc(50% + var(--f)/2) 100%, var(--f) calc(100% - var(--r)),var(--f) var(--f),0 var(--f));
+}
